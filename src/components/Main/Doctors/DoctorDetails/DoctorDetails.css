@@ -1,0 +1,64 @@
+.doctor-card {
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.doctor-card__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #f0f2f5;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.doctor-card__name {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.doctor-card__spec {
+  margin: 2px 0 0;
+  color: #667085;
+  font-size: .95rem;
+}
+
+.doctor-card__meta {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 16px;
+  color: #3b3b3b;
+}
+
+.doctor-card__meta li + li {
+  margin-top: 6px;
+}
+
+.doctor-card__btn {
+  align-self: flex-start;
+  border: 1px solid #155eef;
+  background: #155eef;
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.doctor-card__btn:hover {
+  background: #0f49bb;
+  border-color: #0f49bb;
+}
